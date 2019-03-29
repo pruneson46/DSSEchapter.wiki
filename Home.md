@@ -10,5 +10,5 @@ Notes
 * Peggy chooses example for Section 8, which can be used to illustrate section 7.1-7.3
 * Comments:
   * Choose one example where DS is used to guide the design, i.e. the study is not conducted yet
-  * Section: Limits of Design Science
+  * Add section on Limits of Design Science?
 * Next checkpoint April 4: Skype meeting of Per can attend, otherwise e-mail exchange on status
