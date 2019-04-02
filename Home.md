@@ -1,5 +1,10 @@
 Notes
 
+# Meeting April 2 - Emelie and Per
+* Emelie writes technological rule section
+* Example: prefer a technological rule without tool name to stress generality
+* E-mail discussion with Peggy or Skype April 3, 7am/4pm
+
 # Meeting March 27
 * All ok with the structure
 * Per updates intro and submits first draft by March 31
