@@ -1,5 +1,9 @@
 Notes
 
+# Open items to discuss
+* Terminology: evaluation vs. validation?
+* ABC-model: role of humans in SE research?
+
 # Meeting April 2 - Emelie and Per
 * Emelie writes technological rule section
 * Example: prefer a technological rule without tool name to stress generality
