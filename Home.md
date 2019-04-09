@@ -1,8 +1,12 @@
 Notes
 
-# Open items to discuss
-* Terminology: evaluation vs. validation?
-* ABC-model: role of humans in SE research?
+# Short meeting April 9
+* Next pass - until April 16 - although paper has first prio
+  * Emelie writes Problem understanding or Solution design
+  * Peggy writes Using the Design Science Frame in Software Engineering
+  * Per writes Evaluation/Validation
+* Terminology: evaluation vs. validation? - Adhere to decision on the paper version
+* ABC-model: role of humans in SE research? - clarified
 
 # Meeting April 2 - Emelie and Per
 * Emelie writes technological rule section
