@@ -3,7 +3,7 @@ Notes
 # Short meeting April 9
 * Next pass - until April 16 - although paper has first prio
   * Emelie writes Problem understanding or Solution design
-  * Peggy writes Using the Design Science Frame in Software Engineering
+  * Peggy writes Using the Design Science Frame in Software Engineering. Integrate example in the section if that helps communicating the message.
   * Per writes Evaluation/Validation
 * Terminology: evaluation vs. validation? - Adhere to decision on the paper version
 * ABC-model: role of humans in SE research? - clarified
