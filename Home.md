@@ -3,6 +3,7 @@ Notes
 # Major structural issues
 * Overlap between the DS overview in section 2 and the rest. We need to give an overview, but how much?
 * Example: using Shi as a running example through the full paper, or using the example from the ESEM paper in the overview and then turn to Shi?
+* Restructure: making sections 2-6 subsections in a new section Design Science Constructs (and renaming subsection 2.1 What is Design Science)
 
 # Short meeting April 9
 * Next pass - until April 16 - although paper has first prio
