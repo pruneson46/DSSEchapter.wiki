@@ -2,6 +2,7 @@ Notes
 
 # Discussion items May 2
 * Overall status of chapter
+* Guidance style vs theoretical discussion in the chapter
 * How to present/frame descriptive studies, which are not design science?
 * Use of terms/concepts: problem understanding/conceptualization/characterization?
 * Which example(s) to use?
