@@ -2,7 +2,7 @@ Notes
 
 # Discussion items May 2
 * Overall status of chapter
-* How to present descriptive studies, which are not design science?
+* How to present/frame descriptive studies, which are not design science?
 * Use of terms/concepts: problem understanding/conceptualization/characterization?
 * Which example(s) to use?
 * Wieringa's cycles?
