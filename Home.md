@@ -1,5 +1,13 @@
 Notes
 
+# Discussion items May 2
+* Overall status of chapter
+* How to present descriptive studies, which are not design science?
+* Use of terms/concepts: problem understanding/conceptualization/characterization?
+* Which example(s) to use?
+* Wieringa's cycles?
+* To do list
+
 # Major structural issues
 * Overlap between the DS overview in section 2 and the rest. We need to give an overview, but how much?
 * Example: using Shi as a running example through the full paper, or using the example from the ESEM paper in the overview and then turn to Shi?
