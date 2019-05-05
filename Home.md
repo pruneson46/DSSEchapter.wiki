@@ -1,5 +1,14 @@
 Notes
 
+# Discussion items May 7
+* Overall status of chapter
+* Guidance style vs theoretical discussion in the chapter
+* How to present/frame descriptive studies, which are not design science?
+* Are the terms natural/artificial helpful or disturbing?
+* Use of terms/concepts: technological rule as exemplar vs design theory
+* Wieringa's cycles?
+* To do list
+
 # Discussion items May 2
 * Overall status of chapter
 * Guidance style vs theoretical discussion in the chapter
