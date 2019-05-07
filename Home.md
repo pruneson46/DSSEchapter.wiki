@@ -4,6 +4,7 @@ Notes
 * Overall status of chapter
 * Guidance style vs theoretical discussion in the chapter
 * How to present/frame descriptive studies, which are not design science?
+* Use of terms/concepts: problem understanding/conceptualization/characterization?
 * Are the terms natural/artificial helpful or disturbing?
 * Use of terms/concepts: technological rule as exemplar vs design theory
 * Wieringa's cycles?
@@ -15,7 +16,6 @@ Notes
 * How to present/frame descriptive studies, which are not design science?
 * Use of terms/concepts: problem understanding/conceptualization/characterization?
 * Which example(s) to use?
-* Wieringa's cycles?
 * To do list
 
 # Major structural issues
